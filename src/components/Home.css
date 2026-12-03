@@ -112,7 +112,7 @@
 
 
 
-/* Booking Bar */
+
 .booking-container {
   position: absolute;
   bottom: 80px;
@@ -930,7 +930,7 @@
 .cta-footer {
   text-align: center;
   padding: 150px 20px;
-  background: url("https://dynamic-media-cdn.tripadvisor.com/media/photo-o/0f/87/a1/eb/forest-canopy.jpg?w=2000&h=-1&s=1");
+  background: url("src/assets/DJI_20260909185056_0181_D.jpg");
   background-size: cover;
   background-position: center;
   position: relative;
@@ -943,7 +943,7 @@
   left: 0;
   width: 100%;
   height: 100%;
-  background: rgba(7, 43, 43, 0.8);
+  background: rgba(8, 52, 52, 0.8);
 }
 
 .cta-footer div {
