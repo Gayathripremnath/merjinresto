@@ -83,8 +83,19 @@
   display: block;
 }
 
-.contact-pane .info-intro p {
-  margin-bottom: 8px;
+.contact-pane .info-intro h2 {
+  text-align: center;
+}
+.tagline {
+  margin-bottom: 24px;
+  text-align: center;
+  font-style: italic;
+}
+.pane-title {
+  margin-bottom: 16px;
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #121e12;
 }
 .contact-panes {
   display: grid;
@@ -128,7 +139,7 @@
   font-size: 2rem;
   font-weight: 700;
   color: #121e12;
-  margin-bottom: 16px;
+  margin-bottom: 36px;
   letter-spacing: -0.5px;
 }
 
